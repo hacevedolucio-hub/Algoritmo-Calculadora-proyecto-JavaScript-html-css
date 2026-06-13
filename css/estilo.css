@@ -1,0 +1,52 @@
+.contenedor {
+    max-width: 325px;
+    margin: 50px auto;
+    font-family: Arial, sans-serif;
+}
+
+.calculadora {
+    background: #de9999;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.pantalla {
+    background: #ffffff;
+    color: #000000;
+    text-align: right;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+.botones {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.fila {
+    display: flex;
+    gap: 10px;
+}
+
+.fila button {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.btn-operador,
+.btn-igual,
+.btn-especial {
+    background: rgb(255, 0, 102);
+    color: white;
+}
+
+button:not(.btn-operador):not(.btn-igual):not(.btn-especial) {
+    background: #f2f2f2;
+}
